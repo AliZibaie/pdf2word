@@ -1,0 +1,40 @@
+# Input and output documents (keep local samples out of the repo)
+*.pdf
+*.docx
+*.doc
+*.DOCX
+*.PDF
+
+# Logs and runtime artifacts
+*.log
+*.tmp
+*.temp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.Python
+.venv/
+venv/
+env/
+.env
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Local QA / scratch (renders, diffs, font source trees)
+_qa/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
